@@ -36,7 +36,7 @@ class DepartmentServiceTest {
         var result = departmentService.getAllDepartments();
 
         // Assert
-        assertEquals(1, result.size());~
+        assertEquals(1, result.size());
         assertEquals("IT", result.get(0).getDepartmentName());
     }
 
